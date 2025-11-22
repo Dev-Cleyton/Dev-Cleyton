@@ -8,14 +8,15 @@
     </picture>
 </div>
 
----
+## 📊 Total de Commits (Último Ano)
 
-## 📊 Total de commits (último ano)
-> **Total of Commits (last year): `<<TOTAL_COMMITS_LAST_YEAR>>`**
+<div align="center">
 
-> *Substitua `<<TOTAL_COMMITS_LAST_YEAR>>` pelo número real obtido via GitHub (instruções abaixo).*
+### 🔥Commits
 
----
+<img src="https://img.shields.io/badge/Commits%20(2025)-3-blue?style=for-the-badge"/>
+
+</div>
 
 ## Tecnologias que uso no meu dia acadêmico
 
