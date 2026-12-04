@@ -263,10 +263,19 @@ Aberto a oportunidades profissionais e estágios nas áreas de:
 
 ---
 
+
 <div align="center">
 
-**Engenharia · Tecnologia · Desenvolvimento · Inovação**
+# Cleyton Junior dos Santos
 
-Cleyton Junior dos Santos — Dev-Cleyton
+### Computer Engineering | Software Development
+
+**Artificial Intelligence · Embedded Systems · Industrial Automation**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil_Profissional-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cleyton-junior-dos-santos-47777788)
+
+[![Currículo Lattes](https://img.shields.io/badge/Curr%C3%ADculo_Lattes-CNPq-005A9C?style=for-the-badge&logo=googlescholar&logoColor=white)](http://lattes.cnpq.br/7606344784382981)
+
+![GitHub](https://img.shields.io/badge/GitHub-Dev--Cleyton-181717?style=for-the-badge&logo=github)
 
 </div>
