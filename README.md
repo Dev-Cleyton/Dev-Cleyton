@@ -11,6 +11,9 @@
 
 ![GitHub](https://img.shields.io/badge/GitHub-Dev--Cleyton-181717?style=for-the-badge&logo=github)
 
+[![Currículo Lattes](https://img.shields.io/badge/Curr%C3%ADculo_Lattes-CNPq-005A9C?style=for-the-badge&logo=googlescholar&logoColor=white)](http://lattes.cnpq.br/7606344784382981)
+
+
 </div>
 
 ---
@@ -255,27 +258,23 @@ Aberto a oportunidades profissionais e estágios nas áreas de:
 - Sistemas Embarcados.
 - Automação e Tecnologia Industrial.
 
+
 ---
 
 ## Contato | Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conecte--se_comigo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cleyton-junior-dos-santos-47777788)
+<div align="center">
+
+**Vamos conectar e compartilhar conhecimento!**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil_Profissional-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cleyton-junior-dos-santos-47777788)
+[![Currículo Lattes](https://img.shields.io/badge/Curr%C3%ADculo_Lattes-CNPq-005A9C?style=for-the-badge&logo=googlescholar&logoColor=white)](http://lattes.cnpq.br/7606344784382981)
+[![GitHub](https://img.shields.io/badge/GitHub-Dev--Cleyton-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dev-Cleyton)
 
 ---
 
+**Engenharia · Tecnologia · Desenvolvimento · Inovação**
 
-<div align="center">
-
-# Cleyton Junior dos Santos
-
-### Computer Engineering | Software Development
-
-**Artificial Intelligence · Embedded Systems · Industrial Automation**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil_Profissional-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cleyton-junior-dos-santos-47777788)
-
-[![Currículo Lattes](https://img.shields.io/badge/Curr%C3%ADculo_Lattes-CNPq-005A9C?style=for-the-badge&logo=googlescholar&logoColor=white)](http://lattes.cnpq.br/7606344784382981)
-
-![GitHub](https://img.shields.io/badge/GitHub-Dev--Cleyton-181717?style=for-the-badge&logo=github)
+Cleyton Junior dos Santos — Dev-Cleyton
 
 </div>
