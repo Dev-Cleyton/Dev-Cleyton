@@ -71,7 +71,7 @@ e comunicação entre sistemas.
 
 ### FarmaSys — Sistema de Gestão Comercial
 
-[![Repository](https://img.shields.io/badge/GitHub-FarmaSys-181717?logo=github)](https://github.com/Dev-Cleyton/Sistema-para-Farm-cias)
+[![Repository](https://img.shields.io/badge/GitHub-FarmaSys-181717?logo=github)](https://github.com/Dev-Cleyton/FarmaSys-Portfolio)
 
 Sistema de gestão comercial direcionado a farmácias,
 com funcionalidades administrativas e operacionais.
